@@ -1,0 +1,45 @@
+# Steam Green Theme for Omarchy
+# Inspired by the original Steam client UI (2003)
+# The iconic army green color scheme from Steam's early days
+
+accent = "#968732"
+cursor = "#eff6ee"
+foreground = "#eff6ee"
+background = "#3f4738"
+selection_foreground = "#3f4738"
+selection_background = "#eff6ee"
+
+# Black / Dark background
+color0 = "#2e3429"
+# Red
+color1 = "#c0392b"
+# Green (Steam's signature mid-green)
+color2 = "#6a7d5e"
+# Yellow / Gold (Steam's accent)
+color3 = "#968732"
+# Blue (muted, for variety)
+color4 = "#5a7a6a"
+# Magenta
+color5 = "#7a6a4a"
+# Cyan
+color6 = "#7a9a7a"
+# White / Light text
+color7 = "#eff6ee"
+
+# Bright variants
+# Bright Black (mid-tone)
+color8 = "#4c5844"
+# Bright Red
+color9 = "#e74c3c"
+# Bright Green
+color10 = "#8aaa7a"
+# Bright Yellow / Gold
+color11 = "#b8a040"
+# Bright Blue
+color12 = "#7aaa8a"
+# Bright Magenta
+color13 = "#a08a5a"
+# Bright Cyan
+color14 = "#9abf9a"
+# Bright White
+color15 = "#ffffff"
